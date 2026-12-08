@@ -1,0 +1,38 @@
+# ID Studio – Passport Photo (iPhone app)
+
+> ID Studio crops and sizes a real photo you take on iPhone to the official passport, ID card, visa and driving licence photo rules of 160+ countries (1,200+ documents). It does not generate or retouch faces with AI. Processing stays on the device. Background cleanup is optional and can be turned off for authorities that forbid any editing.
+
+- App Store: https://apps.apple.com/app/id6751745845
+- Independent app. Not affiliated with any government. The receiving authority decides whether a photo is accepted.
+
+## Guides
+- [Can I make a passport photo with ChatGPT?](https://devselcuk.github.io/ai-passport-photo/): AI-generated or AI-edited passport photos are refused by authorities such as the US State Department. What the official rules say, why AI photos fail, and how to make a real one at home.
+- [Irish passport photo at home](https://devselcuk.github.io/en-ie/irish-passport-photo/): You can take your Irish passport photo at home for Passport Online, but not as a selfie. Size, rules, and why the photo must not be edited.
+- [OCI photo size and rules](https://devselcuk.github.io/oci-photo/): OCI card photo upload: square JPEG between 200×200 and 900×900 pixels, max 200 KB, plain light background. When you must upload a new photo, and how to make one at home.
+- [Pasfoto zelf maken](https://devselcuk.github.io/nl/pasfoto-zelf-maken/): Mag je zelf een pasfoto maken? Ja, als hij aan de eisen voldoet: 35 × 45 mm, gezicht 26–30 mm (vanaf 11 jaar), maximaal 6 maanden oud. Zo maak je hem thuis.
+- [Eget pasfoto til Borgerservice](https://devselcuk.github.io/da/pasfoto-borgerservice/): I mange kommuner må du selv medbringe dit pasfoto, printet på fotopapir. Kravene: 35 × 45 mm, hovedet 30–36 mm. Nogle kommuner kræver fotograf eller automat.
+- [ID-kaardi ja passi foto ise](https://devselcuk.github.io/et/dokumendifoto/): Kas ID-kaardi või passi foto võib ise teha? Jah. Iseteeninduses sobib ise tehtud värviline ja töötlemata foto, vähemalt 1300 × 1600 px, 1–5 MB.
+- [Eget körkortsfoto vid förnyelse](https://devselcuk.github.io/sv/korkortsfoto/): Får man ta körkortsfotot själv? Ja, vid förnyelse kan du skicka in ett eget foto med grundhandlingen. Krav: 35 × 45 mm, pupill till haka 14–17 mm.
+- [Zdjęcie do dowodu online](https://devselcuk.github.io/pl/zdjecie-do-dowodu-online/): Do wniosku o dowód osobisty przez internet dołączasz kolorowe zdjęcie min. 492 × 633 px, do 2,5 MB, w proporcjach 35 × 45 mm. Jak zrobić je telefonem.
+
+## Languages
+- [English](https://devselcuk.github.io/)
+- [English (US)](https://devselcuk.github.io/en-us/)
+- [English (Canada)](https://devselcuk.github.io/en-ca/)
+- [Nederlands](https://devselcuk.github.io/nl/)
+- [Dansk](https://devselcuk.github.io/da/)
+- [Svenska](https://devselcuk.github.io/sv/)
+- [Polski](https://devselcuk.github.io/pl/)
+- [Suomi](https://devselcuk.github.io/fi/)
+- [Eesti](https://devselcuk.github.io/et/)
+- [Deutsch (Österreich)](https://devselcuk.github.io/de-at/)
+- [Español](https://devselcuk.github.io/es/)
+- [Italiano](https://devselcuk.github.io/it/)
+- [العربية](https://devselcuk.github.io/ar-sa/)
+- [English (Australia)](https://devselcuk.github.io/en-au/)
+- [Türkçe](https://devselcuk.github.io/tr/)
+- [Українська](https://devselcuk.github.io/uk/)
+- [Français](https://devselcuk.github.io/fr-fr/)
+- [Português (Brasil)](https://devselcuk.github.io/pt-br/)
+- [日本語](https://devselcuk.github.io/ja/)
+- [한국어](https://devselcuk.github.io/ko/)

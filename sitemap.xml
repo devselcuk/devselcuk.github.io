@@ -1,18 +1,31 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://devselcuk.github.io/</loc></url>
-<url><loc>https://devselcuk.github.io/en-us/</loc></url>
-<url><loc>https://devselcuk.github.io/da/</loc></url>
-<url><loc>https://devselcuk.github.io/ar-sa/</loc></url>
-<url><loc>https://devselcuk.github.io/en-ca/</loc></url>
-<url><loc>https://devselcuk.github.io/en-au/</loc></url>
-<url><loc>https://devselcuk.github.io/sv/</loc></url>
-<url><loc>https://devselcuk.github.io/tr/</loc></url>
-<url><loc>https://devselcuk.github.io/uk/</loc></url>
-<url><loc>https://devselcuk.github.io/fr-fr/</loc></url>
-<url><loc>https://devselcuk.github.io/pt-br/</loc></url>
-<url><loc>https://devselcuk.github.io/ja/</loc></url>
-<url><loc>https://devselcuk.github.io/ko/</loc></url>
-<url><loc>https://devselcuk.github.io/privacy/</loc></url>
-<url><loc>https://devselcuk.github.io/terms/</loc></url>
+  <url><loc>https://devselcuk.github.io/</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://devselcuk.github.io/en-us/</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://devselcuk.github.io/en-ca/</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://devselcuk.github.io/nl/</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://devselcuk.github.io/da/</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://devselcuk.github.io/sv/</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://devselcuk.github.io/pl/</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://devselcuk.github.io/fi/</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://devselcuk.github.io/et/</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://devselcuk.github.io/de-at/</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://devselcuk.github.io/es/</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://devselcuk.github.io/it/</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://devselcuk.github.io/ar-sa/</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://devselcuk.github.io/en-au/</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://devselcuk.github.io/tr/</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://devselcuk.github.io/uk/</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://devselcuk.github.io/fr-fr/</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://devselcuk.github.io/pt-br/</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://devselcuk.github.io/ja/</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://devselcuk.github.io/ko/</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://devselcuk.github.io/ai-passport-photo/</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://devselcuk.github.io/en-ie/irish-passport-photo/</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://devselcuk.github.io/oci-photo/</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://devselcuk.github.io/nl/pasfoto-zelf-maken/</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://devselcuk.github.io/da/pasfoto-borgerservice/</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://devselcuk.github.io/et/dokumendifoto/</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://devselcuk.github.io/sv/korkortsfoto/</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://devselcuk.github.io/pl/zdjecie-do-dowodu-online/</loc><lastmod>2026-12-09</lastmod></url>
 </urlset>
